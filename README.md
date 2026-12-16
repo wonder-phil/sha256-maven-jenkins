@@ -12,6 +12,5 @@
 | L3 | Hardened build platform | Experiment with build isolation   |
 
 
-[A simple Jenkins example](./JENKINSExample1.md)
 
-[A Jenkins example using Docker](./BUILD.md)
+[Jenkins examples using Docker](./BUILD.md)
